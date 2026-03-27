@@ -1,0 +1,5 @@
+2026-03-28 00:16:27,329 - INFO - Job started
+2026-03-28 00:16:27,330 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-28 00:16:27,340 - INFO - Rows loaded: 10000
+2026-03-28 00:16:27,341 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': np.float64(0.5002), 'latency_ms': 11, 'seed': 42, 'status': 'success'}
+2026-03-28 00:16:27,342 - INFO - Job completed successfully

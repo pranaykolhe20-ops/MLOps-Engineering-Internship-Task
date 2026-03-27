@@ -1,0 +1,1 @@
+python run.py --input data.csv --config config.yaml --output metrics.json --log-file run.log
